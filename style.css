@@ -1,0 +1,83 @@
+* {
+	box-sizing: border-box;
+}
+h1 {
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+}
+
+.typo {
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+}
+
+.typo-p {
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+    font-size:20px;
+}
+
+#courier-header {
+    font-family: 'Courier New', Courier, monospace;
+    text-align:left;
+}
+
+#courier {
+    font-family:'Courier New', Courier, monospace;
+    text-align:left;
+    font-size:20px;
+}
+
+.default {
+    text-align:left;
+    font-size:20px;
+}
+
+.default text {
+    text-align:left;
+    font-size:20px;
+}
+
+.flexbox {
+    display:flex;
+    flex-direction:Row;
+}
+
+.colors {
+    flex:25%;
+    text-align:left;
+    padding:20px;
+}
+
+.color-1 {
+   background-color:darkgoldenrod;
+    width:70%;
+    text-align:center;
+}
+
+.color-2 {
+   background-color:gainsboro;
+    width:70%;
+    text-align:center;
+}
+
+.color-3 {
+   background-color:chartreuse;
+    width:70%;
+    text-align:center;
+}
+
+.color-4 {
+   background-color:antiquewhite;
+    width:70%;
+    text-align:center;
+}
+
+.cg {
+    font-family:'Times New Roman', Times, serif;
+    text-align:center;
+}
+.color-text {
+    text-align:left;
+    font-size:20px;
+}
